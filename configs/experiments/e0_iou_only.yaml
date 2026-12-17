@@ -1,0 +1,2 @@
+# Baseline: motion only (Kalman + IoU + ByteTrack's two stages). No appearance at all.
+_base_: ../base.yaml

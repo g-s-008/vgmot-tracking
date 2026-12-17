@@ -1,0 +1,7 @@
+# Q1: which appearance features help? BoT-SORT fusion with the osnet_x1_0 encoder.
+_base_: ../base.yaml
+reid:
+  encoder: osnet_x1_0
+tracker:
+  assoc:
+    fusion: botsort

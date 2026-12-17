@@ -1,0 +1,10 @@
+# Q2 baseline: FIXED trust in appearance (same weight for every detection), DeepSORT/FairMOT style.
+_base_: ../base.yaml
+reid:
+  encoder: osnet_x1_0
+tracker:
+  feature_update: always
+  assoc:
+    fusion: weighted
+    lam: 0.5
+    app_rescue_thresh: 0.15

@@ -1,0 +1,42 @@
+# Shared settings. Every experiment file inherits these with `_base_: ../base.yaml`
+# and only changes what it studies. Override anything from the command line, e.g.
+#   python scripts/run_tracker.py --config configs/experiments/e9_ours_full_osnet.yaml dataset.name=MOT20 dataset.root=data/MOT20
+
+dataset:
+  name: MOT17          # MOT17 | MOT20 | DanceTrack
+  root: data/MOT17
+  split: val_half      # tune on train_half, report on val_half
+
+detections:
+  source: yolo         # yolo | oracle (ground-truth boxes)
+  tag: yolo11x         # cache folder name
+  model: yolo11x.pt    # any Ultralytics detector; COCO-pretrained, NOT fine-tuned on MOT (kept fixed for all runs)
+  conf: 0.05
+  nms_iou: 0.7
+  imgsz: 1280
+
+reid:
+  encoder: null        # null = no appearance
+
+tracker:
+  high_thresh: 0.5
+  low_thresh: 0.1
+  new_track_thresh: 0.6
+  max_age: 30
+  min_hits: 2
+  second_stage_iou_thresh: 0.5
+  feature_update: always
+  feature_momentum: 0.9
+  conf_update_thresh: 0.6
+  vis_update_thresh: 0.7
+  visibility_method: pseudo_depth
+  assoc:
+    fusion: iou
+    match_thresh: 0.8
+    iou_gate: 0.1
+    app_rescue_thresh: 0.0
+    lam: 0.5
+    v_low: 0.4
+    v_high: 0.8
+    botsort_theta_app: 0.125
+    botsort_theta_iou: 0.5

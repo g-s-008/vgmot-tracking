@@ -1,0 +1,4 @@
+# Fixed-trust counterpart of e10.
+_base_: e5_weighted_osnet.yaml
+reid:
+  encoder: swin_s_imagenet

@@ -1,0 +1,4 @@
+# Ablation: visibility gate on the MEMORY UPDATE only (fixed-weight cost).
+_base_: e5_weighted_osnet.yaml
+tracker:
+  feature_update: visibility

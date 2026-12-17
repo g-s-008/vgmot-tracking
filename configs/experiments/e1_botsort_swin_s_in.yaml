@@ -1,0 +1,7 @@
+# Q1: which appearance features help? BoT-SORT fusion with the swin_s_imagenet encoder.
+_base_: ../base.yaml
+reid:
+  encoder: swin_s_imagenet
+tracker:
+  assoc:
+    fusion: botsort

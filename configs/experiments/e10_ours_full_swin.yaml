@@ -1,0 +1,4 @@
+# Does the gate also help a weak, generic encoder (the one the original project used)?
+_base_: e9_ours_full_osnet.yaml
+reid:
+  encoder: swin_s_imagenet

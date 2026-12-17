@@ -1,0 +1,7 @@
+# Q1: which appearance features help? BoT-SORT fusion with the dinov2_vits14 encoder.
+_base_: ../base.yaml
+reid:
+  encoder: dinov2_vits14
+tracker:
+  assoc:
+    fusion: botsort

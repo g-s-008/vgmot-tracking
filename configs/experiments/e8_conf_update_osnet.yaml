@@ -1,0 +1,5 @@
+# Control: is visibility just a proxy for detector confidence? Gate the memory update by
+# confidence instead (what the original project did, threshold 0.6).
+_base_: e5_weighted_osnet.yaml
+tracker:
+  feature_update: conf

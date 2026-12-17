@@ -1,0 +1,6 @@
+# OURS: visibility-gated cost + visibility-gated memory update.
+_base_: e5_weighted_osnet.yaml
+tracker:
+  feature_update: visibility
+  assoc:
+    fusion: vis_gated

@@ -1,0 +1,5 @@
+# Ablation: visibility gate on the matching COST only (memory still updated with every crop).
+_base_: e5_weighted_osnet.yaml
+tracker:
+  assoc:
+    fusion: vis_gated
