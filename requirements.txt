@@ -1,0 +1,16 @@
+# core (tracker, tests)
+numpy>=1.23
+scipy>=1.10
+pyyaml>=6.0
+pytest>=7.0
+# detection + appearance features
+torch>=2.1
+torchvision>=0.16
+ultralytics>=8.3
+opencv-python>=4.8
+# evaluation and plots
+matplotlib>=3.7
+pandas>=2.0
+git+https://github.com/JonathonLuiten/TrackEval.git
+# optional: person Re-ID encoder (OSNet). Install separately if pip fails on this line:
+# git+https://github.com/KaiyangZhou/deep-person-reid.git
